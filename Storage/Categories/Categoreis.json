@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "7a3a8fb5-0343-46bb-a330-74864e8e3d6a",
+    "Name": "Screens",
+    "Descreption": "Best oled screens ",
+    "Products": [
+      {
+        "Id": "a4202afe-c055-4bb3-b679-3dfd11fc137f",
+        "Name": "SAMSUNG screen",
+        "Price": 100,
+        "Low": 1,
+        "High": 50,
+        "Quantity": 5000,
+        "Date": "2026-01-06T21:50:59.0010086+03:00",
+        "CompanyName": "samsung"
+      },
+      {
+        "Id": "38c516c1-93d3-431d-a3a1-dc38a0ae4f08",
+        "Name": "Lg screen",
+        "Price": 80,
+        "Low": 1,
+        "High": 50,
+        "Quantity": 5000,
+        "Date": "2026-01-06T21:51:27.6307904+03:00",
+        "CompanyName": "lg"
+      }
+    ]
+  }
+]

@@ -1,0 +1,972 @@
+[
+  {
+    "InvoiceId": "3b10747c-c155-481e-993d-fbcf2dff7654",
+    "UserId": "0b9563f0-2829-4600-b2ef-f3bb71e75a87",
+    "Date": "2026-01-06T20:05:03.794452+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      }
+    ],
+    "totalAmount": 414
+  },
+  {
+    "InvoiceId": "61c3f47d-cf9d-4248-b5d4-03ff34be5690",
+    "UserId": "0b9563f0-2829-4600-b2ef-f3bb71e75a87",
+    "Date": "2026-01-06T20:09:33.667047+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      }
+    ],
+    "totalAmount": 180
+  },
+  {
+    "InvoiceId": "5088e901-4fbf-4c9f-a089-944c4f3f9d66",
+    "UserId": "0b9563f0-2829-4600-b2ef-f3bb71e75a87",
+    "Date": "2026-01-06T20:10:28.3071034+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      },
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 13,
+        "Price": 18,
+        "TotalPrice": 234
+      }
+    ],
+    "totalAmount": 26676
+  },
+  {
+    "InvoiceId": "0cd38cd8-1881-4357-ae6f-70ac3eb81d6f",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:36:13.6042474+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      }
+    ],
+    "totalAmount": 180
+  },
+  {
+    "InvoiceId": "544e6975-3447-4a7d-aff8-a147402f9f92",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:38:51.563898+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      }
+    ],
+    "totalAmount": 180
+  },
+  {
+    "InvoiceId": "a15470f4-27b6-41c3-a18c-0b98106bb62d",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:39:05.0286381+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 11,
+        "Price": 18,
+        "TotalPrice": 198
+      }
+    ],
+    "totalAmount": 198
+  },
+  {
+    "InvoiceId": "e40f354a-3fa0-433d-b032-ccf02624d882",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:41:06.8496784+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      }
+    ],
+    "totalAmount": 180
+  },
+  {
+    "InvoiceId": "d42b92da-58c8-410d-9d9b-ac2615b5bce9",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:45:01.9810418+03:00",
+    "Items": [
+      {
+        "ProductId": "90606480-26d6-4a89-85e7-d1a0f8fc4c97",
+        "Name": "Laptops",
+        "Quantity": 10,
+        "Price": 18,
+        "TotalPrice": 180
+      }
+    ],
+    "totalAmount": 180
+  },
+  {
+    "InvoiceId": "395854b4-c653-4c20-b009-a129eaae6ea2",
+    "UserId": "43061d42-991a-4a11-8fc6-a91bc4ba16cf",
+    "Date": "2026-01-06T21:53:15.409519+03:00",
+    "Items": [
+      {
+        "ProductId": "38c516c1-93d3-431d-a3a1-dc38a0ae4f08",
+        "Name": "Lg screen",
+        "Quantity": 1,
+        "Price": 80,
+        "TotalPrice": 80
+      }
+    ],
+    "totalAmount": 80
+  },
+  {
+    "InvoiceId": "867157a4-d08c-4746-b93a-e46670fb301f",
+    "UserId": "4a2830f6-ad86-493d-bb49-38d058d63652",
+    "Date": "2026-01-07T12:40:31.7556739+03:00",
+    "Items": [
+      {
+        "ProductId": "db8f69fb-838d-4f5c-8af3-372476b42c07",
+        "Name": "Wireless mouse ",
+        "Quantity": 2,
+        "Price": 140,
+        "TotalPrice": 280
+      },
+      {
+        "ProductId": "38c516c1-93d3-431d-a3a1-dc38a0ae4f08",
+        "Name": "Lg screen",
+        "Quantity": 1,
+        "Price": 80,
+        "TotalPrice": 80
+      }
+    ],
+    "totalAmount": 360
+  },
+  {
+    "InvoiceId": "2432e4c7-e23e-449a-8339-1ae847908908",
+    "UserId": "4a2830f6-ad86-493d-bb49-38d058d63652",
+    "Date": "2026-01-07T19:11:38.607178+03:00",
+    "Items": [
+      {
+        "ProductId": "db8f69fb-838d-4f5c-8af3-372476b42c07",
+        "Name": "Wireless mouses",
+        "Quantity": 3,
+        "Price": 102,
+        "TotalPrice": 306
+      }
+    ],
+    "totalAmount": 306
+  }
+]

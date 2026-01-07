@@ -1,0 +1,20 @@
+{
+  "en": {
+    "Main_Form": {
+      "ShowCategoriesButton": "Buy",
+      "Balance": "Balance - #Balance",
+      "Email": "Email Address - #Email",
+      "Welcome": "Welcome - #UserName",
+      "LogOutButton": "Logout"
+    }
+  },
+  "ar": {
+    "Main_Form": {
+      "ShowCategoriesButton": "\u0634\u0631\u0627\u0621",
+      "Balance": "\u0627\u0644\u0631\u0635\u064A\u062F - #Balance",
+      "Email": "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0627\u0644\u0643\u062A\u0631\u0648\u0646\u064A - #Email",
+      "Welcome": "\u0627\u0647\u0644\u0627 \u0628\u0643 - #UserName",
+      "LogOutButton": "\u062A\u0633\u062C\u064A\u0644 \u062E\u0631\u0648\u062C"
+    }
+  }
+}
